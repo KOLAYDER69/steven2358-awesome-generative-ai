@@ -50,6 +50,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [Bloom](https://huggingface.co/docs/transformers/model_doc/bloom) - BLOOM by Hugging Face is a model similar to GPT-3 that has been trained on 46 different languages and 13 programming languages. #opensource
 - [Llama](https://www.llama.com/) - Meta's open source large language model. #opensource
 - [Claude](https://claude.ai/) - Talk to Claude, an AI assistant from Anthropic.
+- [Veselo AI](https://veselo.ai/en/) - Unified OpenAI- and Anthropic-compatible API gateway to 306+ text, video, image, TTS, music, STT, and rerank models, plus a remote OAuth 2.1 MCP server.
 - [Vicuna-13B](https://lmsys.org/blog/2023-03-30-vicuna/) - An open-source chatbot trained by fine-tuning LLaMA on user-shared conversations collected from ShareGPT. #opensource
 - [Mistral](https://mistral.ai/en/models) - Open-weight LLMs by Mistral AI. #opensource
 - [Grok](https://grok.x.ai/) - An LLM by xAI with [open source](https://github.com/xai-org/grok-1) and open weights. #opensource
